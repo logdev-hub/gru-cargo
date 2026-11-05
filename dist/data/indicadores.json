@@ -1,0 +1,14 @@
+{
+  "corte": "2026-11-05",
+  "nota": "Séries preservam seus universos metodológicos e não devem ser somadas.",
+  "teca_faturado_sem_courier": [
+    {"periodo":"3T2025","valor_mil_t":87.0,"fonte":"F07","status":"referência provisória"},
+    {"periodo":"3T2026","valor_mil_t":99.5,"fonte":"F07","status":"referência provisória"},
+    {"periodo":"Jan-set 2025","valor_mil_t":258.5,"fonte":"F07","status":"referência provisória"},
+    {"periodo":"Jan-set 2026","valor_mil_t":277.6,"fonte":"F07","status":"referência provisória"}
+  ],
+  "mensal_importacao_exportacao_2026": [
+    {"mes":"Jan","importacao_t":10831,"exportacao_t":11986},{"mes":"Fev","importacao_t":13618,"exportacao_t":13761},{"mes":"Mar","importacao_t":15027,"exportacao_t":16683},{"mes":"Abr","importacao_t":15079,"exportacao_t":16007},{"mes":"Mai","importacao_t":16269,"exportacao_t":17685},{"mes":"Jun","importacao_t":16568,"exportacao_t":15318},{"mes":"Jul","importacao_t":16631,"exportacao_t":15297},{"mes":"Ago","importacao_t":18028,"exportacao_t":16338},{"mes":"Set","importacao_t":16798,"exportacao_t":16756}
+  ],
+  "composicao_3t2026": [{"segmento":"Automotivo","participacao":20},{"segmento":"Fármaco / químico / hospitalar","participacao":19},{"segmento":"Maquinário","participacao":12},{"segmento":"Outros","participacao":49}]
+}

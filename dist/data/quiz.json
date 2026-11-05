@@ -1,0 +1,4 @@
+[
+  {"pergunta":"Qual indicador mede entrega no prazo e completa?","opcoes":["Lead time","OTIF","Ocupação","Acuracidade"],"resposta":1,"explicacao":"OTIF combina pontualidade e completude."},
+  {"pergunta":"Por que não se deve somar TECA faturado com carga aeroportuária total?","opcoes":["Porque os aeroportos não pesam cargas","Porque podem ter universos, regras e períodos diferentes","Porque exportação não é carga","Porque o TECA é sempre menor"],"resposta":1,"explicacao":"São recortes metodológicos diferentes."}
+]

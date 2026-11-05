@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071827">
+  <meta name="description" content="GRU Cargo LAB — portal independente de inteligência logística aeroportuária sobre o Terminal de Cargas do GRU Airport.">
+  <meta property="og:title" content="GRU Cargo LAB — Por dentro da operação logística aeroportuária">
+  <meta property="og:description" content="Dados rastreáveis, fluxos didáticos, observatório e aprendizagem sobre carga aérea em Guarulhos.">
+  <meta property="og:type" content="website">
+  <title>GRU Cargo LAB · Inteligência logística aeroportuária</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300b89c'/%3E%3Cpath d='M15 40h34M20 33h24M26 25h12' stroke='white' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir direto para o conteúdo</a>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="topo">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="GRU Cargo LAB, início">
+        <span class="brand-mark"><i class="bi bi-box-seam"></i></span>
+        <span><strong>GRU Cargo</strong><small>LAB / 2026</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menu"><i class="bi bi-list"></i></button>
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <a href="#perfil">O terminal</a>
+        <a href="#jornada">Jornada</a>
+        <a href="#observatorio">Dados</a>
+        <a href="#aprendizagem">Aprender</a>
+        <a href="#biblioteca">Fontes</a>
+      </nav>
+      <div class="header-actions" aria-label="Preferências de visualização">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Alternar modo escuro" title="Modo escuro"><i class="bi bi-moon-stars"></i></button>
+        <button class="icon-btn" id="contrastToggle" type="button" aria-label="Ativar alto contraste" title="Alto contraste"><i class="bi bi-circle-half"></i></button>
+        <button class="font-btn" id="fontToggle" type="button" aria-label="Aumentar tamanho do texto" title="Aumentar texto">A+</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="heroTitle">
+      <div class="hero-grid"></div>
+      <div class="hero-copy shell">
+        <div class="eyebrow"><span class="status-dot"></span> OBSERVATÓRIO INDEPENDENTE · CORTE 05.11.2026</div>
+        <h1 id="heroTitle">GRU AIRPORT<br><em>CARGO</em></h1>
+        <p class="hero-subtitle">Por dentro da operação logística aeroportuária</p>
+        <p class="hero-intro">Um laboratório digital para entender como cargas, pessoas, dados e decisões se conectam no maior complexo aeroportuário de carga do Brasil.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#observatorio">Explorar o observatório <i class="bi bi-arrow-up-right"></i></a>
+          <a class="btn btn-ghost" href="#jornada">Ver a jornada da carga <i class="bi bi-arrow-down"></i></a>
+        </div>
+        <p class="hero-note"><i class="bi bi-info-circle"></i> Projeto educacional independente, baseado em fontes públicas. Não é publicação oficial da GRU Airport.</p>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="radar-ring ring-a"></div><div class="radar-ring ring-b"></div><div class="radar-ring ring-c"></div>
+        <div class="hero-plane"><i class="bi bi-airplane-engines"></i></div>
+        <div class="hero-route route-one"></div><div class="hero-route route-two"></div><div class="hero-route route-three"></div>
+        <span class="route-label label-a">SBGR / TECA</span><span class="route-label label-b">INBOUND</span><span class="route-label label-c">OUTBOUND</span>
+        <div class="visual-card visual-card-top"><span>fluxo em foco</span><strong>FÍSICO + DIGITAL</strong><i class="bi bi-diagram-3"></i></div>
+        <div class="visual-card visual-card-bottom"><span>cadeia global</span><strong>24 / 7 / 365</strong><i class="bi bi-globe2"></i></div>
+      </div>
+    </section>
+
+    <section class="metric-strip" aria-label="Indicadores públicos de referência">
+      <div class="shell metrics-grid">
+        <div class="metric"><span class="metric-label">área divulgada</span><strong>145<span> mil m²</span></strong><small>cobertura comercial do terminal</small></div>
+        <div class="metric"><span class="metric-label">cadeia fria</span><strong>24<span> câmaras</span></strong><small>capacidade divulgada pelo operador</small></div>
+        <div class="metric"><span class="metric-label">armazenagem</span><strong>17<span> mil</span></strong><small>posições em transelevadores</small></div>
+        <div class="metric metric-highlight"><span class="metric-label">leitura rápida</span><strong>+14,4<span>%</span></strong><small>3T26 vs 3T25 · TECA faturado, sem courier</small></div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="perfil" aria-labelledby="perfilTitle">
+      <div class="shell">
+        <div class="section-heading split-heading"><div><p class="kicker">MÓDULO 02 / CONTEXTO</p><h2 id="perfilTitle">Um aeroporto é uma<br><span>rede em movimento.</span></h2></div><p class="section-lead">O TECA GRU funciona como interface entre o transporte aéreo, o comércio exterior e uma malha terrestre que alcança a indústria e o consumo.</p></div>
+        <div class="profile-grid">
+          <div class="profile-story">
+            <p class="lead-paragraph">Localizado em Guarulhos, na Região Metropolitana de São Paulo, o terminal reúne recebimento, conferência, movimentação, armazenagem, segregação e expedição para importação, exportação, carga nacional e courier.</p>
+            <div class="callout"><i class="bi bi-compass"></i><div><strong>O que este portal faz</strong><p>Transforma fontes públicas em mapas de entendimento: o que é fato, o que é método e o que ainda precisa ser confirmado.</p></div></div>
+            <a class="text-link" href="https://grucargo.com.br/terminal-de-cargas.aspx" target="_blank" rel="noopener">Abrir a página institucional do terminal <i class="bi bi-arrow-up-right"></i></a>
+          </div>
+          <div class="timeline" aria-label="Linha do tempo documentada">
+            <div class="timeline-item"><span class="timeline-year">1985</span><div><strong>Inauguração do aeroporto</strong><p>O complexo aeroportuário de Guarulhos inicia sua trajetória como infraestrutura estratégica nacional.</p></div></div>
+            <div class="timeline-item"><span class="timeline-year">2012</span><div><strong>Concessão à iniciativa privada</strong><p>A gestão passa a operar sob modelo de concessão aeroportuária.</p></div></div>
+            <div class="timeline-item"><span class="timeline-year">2025–26</span><div><strong>Mais dados, mais diligência</strong><p>Relatórios, páginas comerciais e estatísticas mensais ampliam a leitura — mas com universos metodológicos diferentes.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-navy" id="infraestrutura" aria-labelledby="infraTitle">
+      <div class="shell">
+        <div class="section-heading"><p class="kicker mint">MÓDULO 03 / INFRAESTRUTURA</p><h2 id="infraTitle">A operação começa<br><span>antes do avião.</span></h2><p class="section-lead">Uma leitura visual dos recursos divulgados publicamente — sem misturar capacidade atual com expansão anunciada.</p></div>
+        <div class="infra-grid">
+          <article class="infra-card infra-large"><div class="infra-art art-warehouse"><span class="art-line line-1"></span><span class="art-line line-2"></span><span class="art-line line-3"></span><i class="bi bi-boxes"></i></div><div class="infra-content"><span class="tag">01 / armazenagem</span><h3>Importação & exportação</h3><p>Áreas distintas para recebimento, guarda, classificação, preparação e retirada, com racks e posições automatizadas.</p><a href="https://www.grucargo.com.br/armazenagem.aspx" target="_blank" rel="noopener">Ver fonte operacional <i class="bi bi-arrow-up-right"></i></a></div></article>
+          <article class="infra-card"><div class="infra-icon"><i class="bi bi-snow2"></i></div><span class="tag">02 / integridade</span><h3>Cadeia fria</h3><p>O operador divulga câmaras frigoríficas, monitoramento contínuo e qualificações térmicas. Capacidades e faixas devem ser confirmadas na versão vigente.</p></article>
+          <article class="infra-card"><div class="infra-icon orange"><i class="bi bi-arrow-down-up"></i></div><span class="tag">03 / densidade</span><h3>Transelevadores</h3><p>Automação vertical para armazenagem e retirada: mais densidade, rastreabilidade e velocidade de movimentação.</p></article>
+          <article class="infra-card infra-wide"><div class="infra-icon teal"><i class="bi bi-shield-check"></i></div><div><span class="tag">04 / conformidade</span><h3>Cargas restritas e especiais</h3><p>Segregação física, controles específicos e recursos para operações que dependem de requisitos sanitários, aduaneiros ou de segurança.</p></div><span class="mini-stat">1.584 m² <small>restritas · importação · dado público</small></span></article>
+        </div>
+        <div class="source-line"><i class="bi bi-shield-check"></i> Capacidades publicadas divergem conforme página e data-base. O portal não soma recortes diferentes. <a href="#metodologia">Entenda o método</a></div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="jornada" aria-labelledby="jornadaTitle">
+      <div class="shell">
+        <div class="section-heading split-heading"><div><p class="kicker">MÓDULO 04 / JORNADA DA CARGA</p><h2 id="jornadaTitle">Do pátio ao<br><span>próximo destino.</span></h2></div><p class="section-lead">Fluxos didáticos para aprender a lógica da operação. Não são procedimentos internos oficiais nem substituem manuais, regras aduaneiras ou instruções do terminal.</p></div>
+        <div class="flow-tabs" role="tablist" aria-label="Selecionar fluxo"><button class="flow-tab active" role="tab" aria-selected="true" data-flow="importacao">Importação <i class="bi bi-box-arrow-in-down"></i></button><button class="flow-tab" role="tab" aria-selected="false" data-flow="exportacao">Exportação <i class="bi bi-box-arrow-up-right"></i></button></div>
+        <div class="flow-layout"><div class="flow-rail" id="flowRail" role="list" aria-label="Etapas do fluxo"></div><div class="flow-detail" id="flowDetail" aria-live="polite"></div></div>
+      </div>
+    </section>
+
+    <section class="section section-canvas" id="observatorio" aria-labelledby="obsTitle">
+      <div class="shell">
+        <div class="section-heading split-heading"><div><p class="kicker">MÓDULO 05 / OBSERVATÓRIO</p><h2 id="obsTitle">Os números precisam<br><span>de contexto.</span></h2></div><p class="section-lead">Compare períodos compatíveis e mantenha cada série no seu universo. TECA faturado, carga recebida/embarcada e movimentação aeroportuária total não são a mesma coisa.</p></div>
+        <div class="dashboard-toolbar"><div class="toolbar-title"><span class="live-dot"></span> série pública de referência</div><label>Visão <select id="chartView"><option value="quarter">Trimestres comparáveis</option><option value="monthly">Importação × exportação</option><option value="sector">Composição setorial</option></select></label><button class="btn btn-small" id="downloadCsv"><i class="bi bi-filetype-csv"></i> CSV</button><button class="btn btn-small" id="downloadPng"><i class="bi bi-image"></i> PNG</button></div>
+        <div class="dashboard-grid"><div class="chart-card chart-main"><div class="card-head"><div><span class="tag">TECA faturado · sem courier</span><h3 id="chartTitle">Crescimento entre períodos comparáveis</h3></div><span class="chart-badge">mil toneladas</span></div><div class="chart-wrap"><canvas id="mainChart" aria-label="Gráfico de evolução dos indicadores de carga"></canvas></div></div><div class="insight-card"><span class="tag">leitura analítica</span><strong id="insightValue">+14,4%</strong><p id="insightText">O 3T26 supera o 3T25 no recorte de TECA faturado informado no dossiê de pesquisa.</p><div class="insight-rule"></div><small>Fonte: relatório/indicador público citado em <a href="#biblioteca">Fontes</a>. Valores sujeitos à conferência de versão.</small></div></div>
+        <div class="data-table-wrap"><div class="table-head"><h3>Tabela acessível da série</h3><span>Use os dados para conferir o gráfico.</span></div><div class="table-scroll"><table id="dataTable"><caption class="visually-hidden">Dados usados no gráfico do observatório</caption><thead><tr><th scope="col">Período</th><th scope="col">2025</th><th scope="col">2026</th><th scope="col">Variação</th></tr></thead><tbody></tbody></table></div></div>
+        <div class="method-note" id="metodologia"><i class="bi bi-braces"></i><div><strong>Nota metodológica</strong><p>O conjunto traz os números de referência do dossiê local e das páginas oficiais consultadas. A série mensal de importação/exportação não é somada ao TECA faturado: são medidas operacionais próprias. Números sem série validada aparecem como “referência provisória”.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="tecnologia" aria-labelledby="techTitle">
+      <div class="shell">
+        <div class="section-heading"><p class="kicker">MÓDULO 06 / TECNOLOGIA</p><h2 id="techTitle">Quando o dado encontra<br><span>o volume físico.</span></h2></div>
+        <div class="tech-map"><div class="tech-node node-physical"><span class="node-icon"><i class="bi bi-box-seam"></i></span><strong>Fluxo físico</strong><small>carga · posições · equipamentos</small></div><div class="tech-connector c-one"></div><div class="tech-node node-ident"><span class="node-icon"><i class="bi bi-upc-scan"></i></span><strong>Identificação</strong><small>AWB · HAWB · código de barras</small></div><div class="tech-connector c-two"></div><div class="tech-node node-digital"><span class="node-icon"><i class="bi bi-cpu"></i></span><strong>Fluxo informacional</strong><small>CMS · registros · eventos</small></div><div class="tech-connector c-three"></div><div class="tech-node node-insight"><span class="node-icon"><i class="bi bi-graph-up-arrow"></i></span><strong>Decisão</strong><small>BI · acompanhamento · ação</small></div></div>
+        <div class="cms-plus"><div class="cms-plus-heading"><div><p class="kicker">CMS+ / SISTEMA DE OPERAÇÕES</p><h3>Mais agilidade,<br><span>transparência e controle.</span></h3></div><p>O CMS+ foi lançado pelo GRU Airport Cargo em setembro de 2025 para substituir o CMS atual e modernizar as atividades de importação e exportação no Terminal de Cargas.</p></div><div class="cms-benefits"><article class="cms-benefit"><span class="cms-benefit-icon"><i class="bi bi-grid-1x2"></i></span><div><strong>Interface intuitiva</strong><p>Navegação mais fácil e eficiente, compatível com navegadores e acesso via celular.</p></div></article><article class="cms-benefit"><span class="cms-benefit-icon"><i class="bi bi-eye"></i></span><div><strong>Transparência total</strong><p>Acompanhamento em tempo real do status das cargas, conforme divulgado pelo operador.</p></div></article><article class="cms-benefit"><span class="cms-benefit-icon"><i class="bi bi-lightning-charge"></i></span><div><strong>Agilidade operacional</strong><p>Otimização dos processos de recebimento e entrega de cargas.</p></div></article></div><div class="cms-plus-foot"><span><i class="bi bi-shield-check"></i> Benefícios descritos na fonte oficial</span><a href="https://www.grucargo.com.br/cmsplus-gru-airport-cargo.aspx" target="_blank" rel="noopener">Ler sobre o CMS+ <i class="bi bi-arrow-up-right"></i></a><a href="https://cmsplus.gru.com.br/cms-customer-portal/" target="_blank" rel="noopener">Acessar portal CMS+ <i class="bi bi-box-arrow-up-right"></i></a></div></div>
+        <div class="tech-foot"><span><i class="bi bi-check2-circle"></i> Soluções citadas em fonte pública</span><span>CMS / CMS+ · leitores ópticos · transelevadores · painéis operacionais</span><a href="https://www.grucargo.com.br/tecnologia.aspx" target="_blank" rel="noopener">Consultar página de tecnologia <i class="bi bi-arrow-up-right"></i></a></div>
+      </div>
+    </section>
+
+    <section class="section section-navy" id="cadeia-fria" aria-labelledby="coldTitle">
+      <div class="shell cold-grid"><div><p class="kicker mint">MÓDULO 07 / CARGAS ESPECIAIS</p><h2 id="coldTitle">A temperatura<br><span>também é um dado.</span></h2><p class="section-lead">Na cadeia fria, o produto não espera. Integridade depende de segregação, registro, monitoramento e resposta a desvios.</p><div class="cold-tags"><span>farmacêuticos</span><span>perecíveis</span><span>químicos</span><span>alto valor</span><span>perigosos</span></div><a class="btn btn-primary" href="https://www.grucargo.com.br/nossos-servicos.aspx" target="_blank" rel="noopener">Ver serviços e licenças <i class="bi bi-arrow-up-right"></i></a></div><div class="thermal-diagram" aria-label="Diagrama ilustrativo de cadeia fria"><div class="thermal-line"><span class="thermal-point point-1"><i class="bi bi-box-seam"></i></span><span class="thermal-point point-2"><i class="bi bi-snow2"></i></span><span class="thermal-point point-3"><i class="bi bi-thermometer-half"></i></span><span class="thermal-point point-4"><i class="bi bi-shield-check"></i></span></div><div class="thermal-labels"><span>receber</span><span>segregar</span><span>monitorar</span><span>liberar</span></div><div class="thermal-readout"><span>integridade térmica</span><strong>CONTROLE CONTÍNUO</strong><small>ilustração conceitual · não representa uma tela interna</small></div></div></div>
+    </section>
+
+    <section class="section section-light" id="tarifas" aria-labelledby="tarifasTitle">
+      <div class="shell"><div class="section-heading split-heading"><div><p class="kicker">MÓDULO 08 / CUSTOS</p><h2 id="tarifasTitle">Tempo na carga,<br><span>custo na conta.</span></h2></div><p class="section-lead">Simulador educacional com valores exemplificativos da tabela TECA GRU 2026 citada no dossiê. Estimativa, não orçamento oficial.</p></div><div class="cost-layout"><div class="cost-form"><div class="form-row"><label for="costWeight">Peso de referência (kg)<input id="costWeight" type="number" min="1" value="1000"></label><label for="costDays">Dias / fração<input id="costDays" type="number" min="1" value="2"></label></div><label for="costService">Serviço exemplificativo<select id="costService"><option value="122.42">Câmara frigorífica · R$ 122,42 / dia / PCG</option><option value="224.26">Desconsolidação · R$ 224,26 / PCG</option><option value="154.46">Contêiner refrigerado · R$ 154,46 / equipamento / dia</option><option value="308.93">Permanência de veículo · R$ 308,93 / 12h</option><option value="258.59">Acompanhamento de carga especial · R$ 258,59 / hora</option></select></label><button class="btn btn-primary" id="calculateCost">Calcular estimativa <i class="bi bi-calculator"></i></button><p class="form-help"><i class="bi bi-info-circle"></i> Peso é mantido como contexto didático; cada serviço possui unidade e regra própria.</p></div><div class="cost-result"><span class="tag">estimativa simples</span><strong id="costValue">R$ 244,84</strong><p id="costBreakdown">R$ 122,42 × 2 dias/frações</p><div class="cost-meter"><span></span></div><small>Consulte a tabela vigente e as condições aplicáveis antes de qualquer contratação.</small><a href="https://www.grucargo.com.br/media/70499/Tabela-de-Servi%C3%A7os-TECA-GRU-2026_v1.pdf" target="_blank" rel="noopener">Abrir tabela de serviços 2026 <i class="bi bi-arrow-up-right"></i></a></div></div></div>
+    </section>
+
+    <section class="section section-canvas" id="midia" aria-labelledby="midiaTitle">
+      <div class="shell"><div class="section-heading split-heading"><div><p class="kicker">MÓDULO 09 / VÍDEOS</p><h2 id="midiaTitle">Aprender também<br><span>é observar.</span></h2></div><p class="section-lead">Vídeos oficiais incorporados diretamente do YouTube. Os IDs foram conferidos na página oficial do GRU Airport; se o embed estiver bloqueado, use o link do original.</p></div><div class="media-grid"><article class="media-card media-feature"><div class="media-video"><iframe src="https://www.youtube-nocookie.com/embed/M3dRDBqf9yc?start=13&rel=0" title="Terminal de Cargas — GRU Airport" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="media-meta"><span>Terminal de Cargas · 29/06/2023</span><a href="https://www.youtube.com/watch?v=M3dRDBqf9yc&t=13s" target="_blank" rel="noopener">Abrir original <i class="bi bi-arrow-up-right"></i></a></div></article><article class="media-card"><div class="media-video"><iframe src="https://www.youtube-nocookie.com/embed/v8DxXFTNCSA?start=46&rel=0" title="Riscos à aviação — GRU Airport" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="media-meta"><span>Riscos à aviação · 26/07/2023</span><a href="https://www.youtube.com/watch?v=v8DxXFTNCSA&t=46s" target="_blank" rel="noopener">Abrir original <i class="bi bi-arrow-up-right"></i></a></div></article><article class="media-card"><div class="media-video"><iframe src="https://www.youtube-nocookie.com/embed/IfKDoCulvCA?rel=0" title="GRU Airport — maior aeroporto da América do Sul" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="media-meta"><span>GRU Airport · 26/11/2020</span><a href="https://www.youtube.com/watch?v=IfKDoCulvCA" target="_blank" rel="noopener">Abrir original <i class="bi bi-arrow-up-right"></i></a></div></article></div></div>
+    </section>
+
+    <section class="section section-light" id="galeria" aria-labelledby="galeriaTitle">
+      <div class="shell"><div class="section-heading split-heading"><div><p class="kicker">MÓDULO 10 / GALERIA</p><h2 id="galeriaTitle">Dados para<br><span>ver a operação.</span></h2></div><p class="section-lead">As imagens recebidas da palestra mostram telas e dados potencialmente restritos e foram mantidas fora da publicação. Aqui, os painéis visuais usam dados públicos do dossiê e das páginas institucionais fornecidas.</p></div><div class="gallery-grid"><button class="gallery-card gallery-a" data-gallery-title="Fluxo físico e informacional" data-gallery-detail="O portal institucional cita CMS/CMS+, identificação por AWB/HAWB e uso de códigos de barras para conectar o movimento físico ao registro operacional." data-gallery-source="https://www.grucargo.com.br/tecnologia.aspx" data-gallery-source-label="Fonte F12 · Tecnologia do TECA" aria-label="Ver dados sobre fluxo físico e informacional"><span class="gallery-visual"><i class="bi bi-diagram-3"></i><b>CMS / CMS+</b><small>AWB · HAWB · código de barras</small></span><strong>Fluxo físico + dado</strong><small>dados públicos · tecnologia · F03 / F12</small></button><button class="gallery-card gallery-b" data-gallery-title="Armazenagem vertical" data-gallery-detail="O recorte institucional do GRU Airport informa 17 mil posições em transelevadores e 24 linhas de rack para paletização na exportação." data-gallery-source="https://www.gru.com.br/pt/institucional/sobre-gru-airport/terminais" data-gallery-source-label="Fonte F09 · Terminais GRU Airport" aria-label="Ver dados sobre armazenagem vertical"><span class="gallery-visual"><i class="bi bi-boxes"></i><b>17 mil posições</b><small>24 linhas de rack · exportação</small></span><strong>Armazenagem vertical</strong><small>dados divulgados · infraestrutura · F09</small></button><button class="gallery-card gallery-c" data-gallery-title="Cadeia fria" data-gallery-detail="A página do terminal divulga 24 câmaras frias, 33 mil m³ e operação entre -18°C e +25°C. O dado é apresentado como divulgação do operador, sem extrapolação." data-gallery-source="https://grucargo.com.br/terminal-de-cargas.aspx" data-gallery-source-label="Fonte F02 · Terminal de Cargas" aria-label="Ver dados sobre cadeia fria"><span class="gallery-visual"><i class="bi bi-snow2"></i><b>24 câmaras</b><small>33 mil m³ · −18°C a +25°C</small></span><strong>Cadeia fria</strong><small>dados divulgados · integridade · F02</small></button><button class="gallery-card gallery-d" data-gallery-title="Conexão multimodal" data-gallery-detail="O operador informa mais de 800 operações diárias e 21 companhias cargueiras no TECA GRU. O indicador é mantido no escopo institucional da fonte." data-gallery-source="https://grucargo.com.br/terminal-de-cargas.aspx" data-gallery-source-label="Fonte F02 · Terminal de Cargas" aria-label="Ver dados sobre conexão multimodal"><span class="gallery-visual"><i class="bi bi-signpost-split"></i><b>+800 operações/dia</b><small>21 companhias cargueiras</small></span><strong>Conexão multimodal</strong><small>dados divulgados · rede · F02</small></button></div></div>
+      <div class="shell gallery-detail-panel" id="galleryDetailPanel" hidden><button class="gallery-detail-close" id="galleryDetailClose" type="button" aria-label="Fechar detalhes"><i class="bi bi-x-lg"></i></button><div class="gallery-detail-art" id="inlineGalleryArt"><i class="bi bi-diagram-3"></i></div><div class="gallery-detail-copy"><span class="tag">dados públicos · leitura rápida</span><h3 id="inlineGalleryTitle">Detalhes do painel</h3><p id="inlineGalleryText">Selecione um card para ver a explicação e a fonte.</p><a class="text-link" id="inlineGallerySource" href="#" target="_blank" rel="noopener">Abrir fonte <i class="bi bi-arrow-up-right"></i></a></div></div>
+    </section>
+
+    <section class="section section-navy" id="aprendizagem" aria-labelledby="learningTitle">
+      <div class="shell"><div class="section-heading split-heading"><div><p class="kicker mint">MÓDULO 11 / APRENDIZAGEM</p><h2 id="learningTitle">Aprenda como<br><span>um operador.</span></h2></div><p class="section-lead">Glossário e quiz para estudantes de cursos técnicos. Conceitos simples, rigorosos e aplicáveis ao dia a dia da logística.</p></div><div class="learning-layout"><div class="glossary-panel"><div class="panel-head"><h3>Glossário operacional</h3><label class="search-field"><i class="bi bi-search"></i><input id="glossarySearch" type="search" placeholder="Buscar conceito" aria-label="Buscar conceito no glossário"></label></div><div class="glossary-list" id="glossaryList"></div></div><div class="quiz-panel"><div class="quiz-top"><div><span class="tag">quiz rápido</span><h3 id="quizQuestion">Carregando questão…</h3></div><span class="quiz-count" id="quizCount">1 / 20</span></div><div class="quiz-options" id="quizOptions"></div><div class="quiz-feedback" id="quizFeedback" role="status"></div><div class="quiz-footer"><div class="progress"><span id="quizProgress"></span></div><button class="btn btn-primary btn-small" id="quizNext" disabled>Próxima <i class="bi bi-arrow-right"></i></button></div></div></div></div>
+    </section>
+
+    <section class="section section-light" id="biblioteca" aria-labelledby="libraryTitle">
+      <div class="shell"><div class="section-heading split-heading"><div><p class="kicker">MÓDULO 12 / BIBLIOTECA</p><h2 id="libraryTitle">Fontes para<br><span>ir mais fundo.</span></h2></div><p class="section-lead">Documentos e páginas oficiais consultados, com classificação de uso. Pesquise por tema ou instituição e abra sempre o original.</p></div><div class="library-toolbar"><label class="search-field"><i class="bi bi-search"></i><input id="librarySearch" type="search" placeholder="Pesquisar documentos, temas ou instituições" aria-label="Pesquisar biblioteca documental"></label><select id="libraryFilter" aria-label="Filtrar por categoria"><option value="all">Todas as categorias</option><option value="operacao">Operação</option><option value="tarifas">Tarifas</option><option value="regulacao">Regulação</option><option value="dados">Dados e estatísticas</option><option value="institucional">Institucional</option></select></div><div class="library-list" id="libraryList"></div><div class="library-empty" id="libraryEmpty" hidden>Nenhuma fonte encontrada com esse filtro.</div></div>
+    </section>
+
+    <section class="section section-method" id="metodologia-final" aria-labelledby="methodTitle"><div class="shell method-grid"><div><p class="kicker">TRANSPARÊNCIA</p><h2 id="methodTitle">O que é público,<br><span>o que é hipótese.</span></h2></div><div class="method-copy"><p>Este laboratório prioriza fontes primárias e preserva o recorte original dos indicadores. Análises próprias são marcadas como análise; capacidades com divergência são apresentadas como “divulgadas” e não somadas.</p><div class="legend"><span><i class="legend-dot verified"></i> fonte oficial</span><span><i class="legend-dot provisional"></i> referência provisória</span><span><i class="legend-dot analysis"></i> análise do laboratório</span></div><a class="btn btn-ghost" href="docs/fontes.html">Ler inventário completo <i class="bi bi-arrow-up-right"></i></a></div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="shell footer-grid"><div><a class="brand footer-brand" href="#inicio"><span class="brand-mark"><i class="bi bi-box-seam"></i></span><span><strong>GRU Cargo</strong><small>LAB / 2026</small></span></a><p>Portal educacional independente sobre inteligência logística aeroportuária.</p></div><div><span class="footer-label">NAVEGAR</span><a href="#observatorio">Observatório</a><a href="#aprendizagem">Aprendizagem</a><a href="#biblioteca">Biblioteca</a></div><div><span class="footer-label">FONTES OFICIAIS</span><a href="https://www.grucargo.com.br/" target="_blank" rel="noopener">GRU Airport Cargo</a><a href="https://www.gru.com.br/" target="_blank" rel="noopener">GRU Airport</a><a href="https://www.gov.br/anac/" target="_blank" rel="noopener">ANAC</a></div><div><span class="footer-label">PROJETO</span><a href="docs/README.md">Documentação</a><a href="docs/RELATORIO_TESTES.md">Relatório de testes</a><a href="docs/ANALISE_CONFIDENCIALIDADE.md">Confidencialidade</a></div></div><div class="shell footer-bottom"><span>© 2026 GRU Cargo LAB · projeto independente</span><button class="back-top" id="backTop" type="button">Voltar ao topo <i class="bi bi-arrow-up"></i></button></div></footer>
+
+  <div class="modal" id="galleryModal" role="dialog" aria-modal="true" aria-labelledby="galleryModalTitle" hidden><div class="modal-backdrop" data-close-modal></div><div class="modal-card"><button class="modal-close" data-close-modal aria-label="Fechar"><i class="bi bi-x-lg"></i></button><div class="modal-art" id="modalArt"><i class="bi bi-diagram-3"></i></div><h2 id="galleryModalTitle">Dados públicos</h2><p id="galleryModalText">Visualização baseada em fontes públicas.</p><a class="text-link" id="galleryModalSource" href="#" target="_blank" rel="noopener">Abrir fonte <i class="bi bi-arrow-up-right"></i></a></div></div>
+  <div class="toast-message" id="toastMessage" role="status" aria-live="polite"></div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
